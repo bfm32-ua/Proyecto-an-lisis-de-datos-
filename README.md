@@ -1,4 +1,4 @@
-#Diabetes Risk Prediction — Comparative ML Study
+## Diabetes Risk Prediction — Comparative ML Study
 
 Binary classification project predicting diabetes diagnosis from clinical and lifestyle features.  
 Five models compared end-to-end: Logistic Regression, Decision Tree, Random Forest, Neural Network, and XGBoost.
